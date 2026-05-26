@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prisen du ikke ser — Fairtrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#topp" class="nav-logo">
+        <span class="logo-mark">✦</span> Fairtrade
+      </a>
+      <ul class="nav-links">
+        <li><a href="#prisen">Prisen</a></li>
+        <li><a href="#historier">Historier</a></li>
+        <li><a href="#fakta">Fakta</a></li>
+        <li><a href="#hva-er">Hva er det?</a></li>
+        <li><a href="#handling" class="nav-cta">Ta valget</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="topp" class="hero">
+    <div class="hero-bg-text" aria-hidden="true">URETTFERDIG</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Du betalte 35 kr for den sjokoladen.</p>
+      <h1 class="hero-title reveal">
+        Bonden fikk<br/>
+        <span class="price-highlight" id="farmer-cut">1,40</span>
+        <span class="hero-kr"> kr.</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Det er <strong>4 %</strong> av det du la ut.<br/>
+        Resten forsvinner opp i systemet.
+      </p>
+      <a href="#prisen" class="btn-primary reveal">Se hva som egentlig skjer →</a>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Skroll ned</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- PRICE BREAKDOWN -->
+  <section id="prisen" class="section-dark">
+    <div class="container">
+      <div class="section-tag">Pengesporet</div>
+      <h2 class="section-title">Velg en vare.<br/>Se hvor pengene dine går.</h2>
+
+      <div class="product-switcher">
+        <button class="prod-btn active" data-product="sjokolade">🍫 Sjokolade</button>
+        <button class="prod-btn" data-product="kaffe">☕ Kaffe</button>
+        <button class="prod-btn" data-product="banan">🍌 Banan</button>
+        <button class="prod-btn" data-product="bomull">👕 T-skjorte</button>
+      </div>
+
+      <div class="breakdown-viz">
+        <div class="breakdown-left">
+          <p class="product-price-label">Du betaler</p>
+          <p class="product-price" id="total-price">35 kr</p>
+          <p class="product-name" id="product-name">for en 100g sjokolade</p>
+        </div>
+        <div class="breakdown-bars" id="breakdown-bars">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+
+      <div class="farmer-callout" id="farmer-callout">
+        <!-- Filled by JS -->
+      </div>
+
+      <p class="breakdown-note">
+        Med <span class="green-word">Fairtrade</span> er bøndens andel garantert høyere — og de får i tillegg en <em>Fairtrade-premie</em> som går til lokalsamfunnet.
+      </p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="historier" class="section-light">
+    <div class="container">
+      <div class="section-tag dark">En av dem</div>
+      <div class="story-grid">
+        <div class="story-left reveal-left">
+          <h2 class="section-title dark">Amara dyrker kakaoen<br/>i sjokoladen din.</h2>
+          <p class="story-body">
+            Hun bor i Elfenbenskysten, verdens største kakaoprodusent. Hun arbeider fra daggry til solnedgang. Barna hennes hjelper til etter skolen.
+          </p>
+          <p class="story-body">
+            Uten Fairtrade tjener hun omtrent <strong>kr 560 i måneden</strong> — langt under fattigdomsgrensen. Det er ikke en levelig lønn. Det er overlevelse.
+          </p>
+          <p class="story-body">
+            Med Fairtrade: garantert minstepris, bedre arbeidsforhold, og en premie som kan brukes på skole, helsehjelp eller rent vann for landsbyen.
+          </p>
+          <div class="story-stat-row">
+            <div class="story-stat">
+              <span class="sstat-num">71 %</span>
+              <span class="sstat-label">av verdens kakao dyrkes i Vest-Afrika</span>
+            </div>
+            <div class="story-stat">
+              <span class="sstat-num">2 $</span>
+              <span class="sstat-label">er gjennomsnittlig dagsinntekt for en kakaobonde</span>
+            </div>
+          </div>
+        </div>
+        <div class="story-right reveal-right">
+          <div class="story-visual">
+            <div class="story-portrait">
+              <div class="portrait-placeholder">
+                <span class="portrait-letter">A</span>
+              </div>
+              <div class="portrait-caption">
+                <strong>Amara K.</strong>
+                <span>Kakaobonde, Elfenbenskysten</span>
+                <span class="portrait-tag">Ikke Fairtrade-sertifisert</span>
+              </div>
+            </div>
+            <div class="vs-divider">VS</div>
+            <div class="story-portrait">
+              <div class="portrait-placeholder ft">
+                <span class="portrait-letter">K</span>
+              </div>
+              <div class="portrait-caption">
+                <strong>Kofi A.</strong>
+                <span>Kakaobonde, Ghana</span>
+                <span class="portrait-tag ft-tag">Fairtrade-sertifisert ✓</span>
+              </div>
+            </div>
+          </div>
+          <div class="compare-table">
+            <div class="compare-row header">
+              <span></span>
+              <span>Uten FT</span>
+              <span>Med FT</span>
+            </div>
+            <div class="compare-row">
+              <span>Minstepris</span>
+              <span class="bad">Ingen</span>
+              <span class="good">Garantert</span>
+            </div>
+            <div class="compare-row">
+              <span>Barnearbeid</span>
+              <span class="bad">Vanlig</span>
+              <span class="good">Forbudt</span>
+            </div>
+            <div class="compare-row">
+              <span>Lokalsamfunn</span>
+              <span class="bad">Ingen støtte</span>
+              <span class="good">Fairtrade-premie</span>
+            </div>
+            <div class="compare-row">
+              <span>Miljøkrav</span>
+              <span class="bad">Minimalt</span>
+              <span class="good">Strenge krav</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAKTA -->
+  <section id="fakta" class="section-green">
+    <div class="container">
+      <div class="section-tag">Tallene lyver ikke</div>
+      <h2 class="section-title">Fairtrade i tall</h2>
+      <div class="facts-grid">
+        <div class="fact-card reveal">
+          <span class="fact-num" data-count="1800000" data-suffix="">1,8M</span>
+          <p class="fact-label">Bønder og arbeidere i Fairtrade-systemet</p>
+        </div>
+        <div class="fact-card reveal">
+          <span class="fact-num" data-count="160" data-suffix="+">160+</span>
+          <p class="fact-label">Land der Fairtrade-produkter selges</p>
+        </div>
+        <div class="fact-card reveal">
+          <span class="fact-num" data-count="950" data-suffix="M">950M</span>
+          <p class="fact-label">Euro i Fairtrade-premie utbetalt siden 2011</p>
+        </div>
+        <div class="fact-card reveal">
+          <span class="fact-num" data-count="30" data-suffix="%">30%</span>
+          <p class="fact-label">Mer inntekt for kakaobønder med Fairtrade</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HVA ER FAIRTRADE -->
+  <section id="hva-er" class="section-light">
+    <div class="container">
+      <div class="section-tag dark">Hva er egentlig Fairtrade?</div>
+      <h2 class="section-title dark">Ikke en trend.<br/>En internasjonal merkeordning.</h2>
+      <div class="explainer-steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Bønder søker sertifisering</h3>
+            <p>Bønder og arbeidere i lavinntektsland søker å bli Fairtrade-sertifiserte. De må oppfylle strenge krav til arbeidsforhold, miljø og demokratisk organisering.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Garantert minstepris</h3>
+            <p>Fairtrade garanterer en minstepris for varene — uavhengig av hva markedet gjør. Om prisen faller, er bonden beskyttet. Det gir forutsigbarhet og stabilitet.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Fairtrade-premien</h3>
+            <p>I tillegg til prisen betaler kjøper en premie direkte til kooperativet. Bøndene selv bestemmer hva pengene skal brukes til — skole, brønner, klinikk, veier.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>Du ser logoen — du gjør valget</h3>
+            <p>Ser du Fairtrade-merket i butikken? Da vet du at noen andre enn deg og produsenten har sjekket at det faktisk stemmer. Du kan stole på det.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz-section" class="section-dark">
+    <div class="container quiz-container">
+      <div class="section-tag">Test deg selv</div>
+      <h2 class="section-title" id="quiz-heading">Vet du nok?</h2>
+      <div id="quiz-box">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- HANDLING / CTA -->
+  <section id="handling" class="section-cta">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-eyebrow reveal">Hva gjør du nå?</div>
+        <h2 class="cta-title reveal">
+          Ett valg.<br/>
+          <span class="cta-accent">Enorm forskjell.</span>
+        </h2>
+        <p class="cta-body reveal">
+          Du trenger ikke endre hele livet ditt. Start med én ting — neste gang du kjøper kaffe, sjokolade eller banan. Se etter merket.
+        </p>
+        <div class="cta-actions reveal">
+          <a href="https://www.fairtrade.net/no-no" target="_blank" rel="noopener" class="btn-primary">
+            Finn Fairtrade-produkter →
+          </a>
+          <button class="btn-secondary" id="share-btn">
+            Del denne siden
+          </button>
+        </div>
+        <div class="cta-logo-area reveal">
+          <div class="ft-logo-mock">
+            <div class="ft-logo-inner">
+              <span class="ft-person">&#9760;</span>
+            </div>
+            <div class="ft-wordmark">
+              <span class="ft-fair">FAIRTRADE</span>
+              <span class="ft-certified">Sertifisert</span>
+            </div>
+          </div>
+          <p class="logo-caption">Se etter dette merket i butikkhyllen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner container">
+      <div class="footer-left">
+        <p class="footer-logo">✦ Prisen du ikke ser</p>
+        <p class="footer-sub">En kampanje for Fairtrade — laget av ungdom, for ungdom.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.fairtrade.net/no-no" target="_blank" rel="noopener">Fairtrade.net</a>
+        <a href="https://snl.no/Fairtrade_-_merkeordning" target="_blank" rel="noopener">SNL om Fairtrade</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="share-toast" id="share-toast">Lenke kopiert! Del den videre. 🌍</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
